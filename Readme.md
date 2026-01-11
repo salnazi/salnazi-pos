@@ -66,3 +66,4 @@ The system uses a prefixed table structure defined in `db_connect.php`. Below is
 
 ## 📄 License
 This project is developed for internal business use. All UI components are optimized for **Salnazi POS** branding.
+Support : salnazi@gmail.com
